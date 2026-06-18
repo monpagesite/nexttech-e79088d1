@@ -34,19 +34,19 @@ const Header: React.FC = () => {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-[#0A0A0A]/95 backdrop-blur-lg border-b border-[rgba(255,255,255,0.08)]' : 'bg-transparent'
+        isScrolled ? 'bg-white/95 backdrop-blur-lg border-b border-gray-200 shadow-sm' : 'bg-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <a href="#hero" onClick={(e) => handleNavClick(e, '#hero')} className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-gradient-to-br from-[#00D9A3] to-[#00F5B8] rounded-lg flex items-center justify-center">
-              <span className="text-[#0A0A0A] font-bold text-xl">N</span>
+            <div className="w-10 h-10 bg-gradient-to-br from-blue-600 to-blue-500 rounded-lg flex items-center justify-center shadow-lg shadow-blue-500/30">
+              <span className="text-white font-bold text-xl">N</span>
             </div>
             <div className="hidden sm:block">
-              <div className="text-[#F1F1EE] font-bold text-lg leading-tight">{siteContent.company.name}</div>
-              <div className="text-[#8B8B8B] text-xs">{siteContent.company.nameEn}</div>
+              <div className="text-gray-900 font-bold text-lg leading-tight">{siteContent.company.name}</div>
+              <div className="text-gray-500 text-xs">{siteContent.company.nameEn}</div>
             </div>
           </a>
 
@@ -57,7 +57,7 @@ const Header: React.FC = () => {
                 key={link.href}
                 href={link.href}
                 onClick={(e) => handleNavClick(e, link.href)}
-                className="text-[#F1F1EE] hover:text-[#00D9A3] transition-colors duration-200 text-sm font-medium"
+                className="text-gray-700 hover:text-blue-600 transition-colors duration-200 text-sm font-medium"
               >
                 {link.label}
               </a>
@@ -68,7 +68,7 @@ const Header: React.FC = () => {
           <a
             href="#contact"
             onClick={(e) => handleNavClick(e, '#contact')}
-            className="hidden lg:block bg-[#00D9A3] text-[#0A0A0A] font-semibold px-6 py-3 rounded-full hover:bg-[#00F5B8] transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,217,163,0.4)] text-sm"
+            className="hidden lg:block bg-blue-600 text-white font-semibold px-6 py-3 rounded-full hover:bg-blue-700 transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/30 text-sm"
           >
             無料相談
           </a>
@@ -76,7 +76,7 @@ const Header: React.FC = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="lg:hidden text-[#F1F1EE] p-2"
+            className="lg:hidden text-gray-900 p-2"
             aria-label="Toggle menu"
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -85,14 +85,14 @@ const Header: React.FC = () => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden py-6 border-t border-[rgba(255,255,255,0.08)]">
+          <div className="lg:hidden py-6 border-t border-gray-200">
             <nav className="flex flex-col gap-4">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
                   onClick={(e) => handleNavClick(e, link.href)}
-                  className="text-[#F1F1EE] hover:text-[#00D9A3] transition-colors duration-200 text-base font-medium py-2"
+                  className="text-gray-700 hover:text-blue-600 transition-colors duration-200 text-base font-medium py-2"
                 >
                   {link.label}
                 </a>
@@ -100,7 +100,7 @@ const Header: React.FC = () => {
               <a
                 href="#contact"
                 onClick={(e) => handleNavClick(e, '#contact')}
-                className="bg-[#00D9A3] text-[#0A0A0A] font-semibold px-6 py-3 rounded-full hover:bg-[#00F5B8] transition-all duration-300 text-center mt-2"
+                className="bg-blue-600 text-white font-semibold px-6 py-3 rounded-full hover:bg-blue-700 transition-all duration-300 text-center mt-2"
               >
                 無料相談
               </a>

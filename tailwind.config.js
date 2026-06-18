@@ -7,15 +7,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#0A0A0A',
-        secondary: '#1A1A1A',
-        accent: '#00D9A3',
-        'accent-bright': '#00F5B8',
-        background: '#0A0A0A',
-        surface: '#1A1A1A',
-        text: '#F1F1EE',
-        'text-muted': '#8B8B8B',
-        'text-dim': '#5A5A5A',
+        primary: '#FFFFFF',
+        secondary: '#F8F9FA',
+        accent: '#2563EB',
+        'accent-bright': '#3B82F6',
+        background: '#FFFFFF',
+        surface: '#F8F9FA',
+        text: '#111827',
+        'text-muted': '#6B7280',
+        'text-dim': '#9CA3AF',
       },
       fontFamily: {
         sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'sans-serif'],

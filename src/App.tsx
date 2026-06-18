@@ -37,7 +37,7 @@ function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#0A0A0A] text-[#F1F1EE]">
+    <div className="min-h-screen bg-white text-gray-900">
       <Header />
       <main>
         <HeroSection />
